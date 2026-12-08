@@ -16,6 +16,10 @@
     "profile": {
       "type": "string"
     },
+    "auditable": {
+      "type": "boolean",
+      "default": false
+    },
     "target-dir": {
       "type": "string"
     },

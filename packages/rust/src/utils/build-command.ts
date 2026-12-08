@@ -12,6 +12,10 @@ export function buildCommand(
     args.push(`+${options.toolchain}`);
   }
 
+  if (options.auditable) {
+    args.push('auditable');
+  }
+
   args.push(baseCommand);
 
   for (const [key, value] of Object.entries(options)) {
@@ -20,6 +24,10 @@ export function buildCommand(
     }
 
     if (key === 'args') {
+      continue;
+    }
+
+    if (key === 'auditable') {
       continue;
     }
 

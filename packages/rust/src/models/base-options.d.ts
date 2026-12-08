@@ -8,4 +8,5 @@ export interface BaseOptions {
   features?: string | string[];
   'all-features'?: boolean;
   args?: string | string[];
+  auditable?: boolean;
 }

@@ -23,6 +23,18 @@ describe('build command', () => {
     `);
   });
 
+  it('should build a command for cargo with auditable enabled', () => {
+    const command = buildCommand('build', { auditable: true }, context);
+    expect(command).toMatchInlineSnapshot(`
+      Array [
+        "auditable",
+        "build",
+        "-p",
+        "project",
+      ]
+    `);
+  });
+
   it('should always have the toolchain before all other arguments with a "+"', () => {
     const command = buildCommand(
       'run',
@@ -92,11 +104,7 @@ describe('build command', () => {
 
   describe('user arguments', () => {
     it('should put single string user arguments at the end of the command after --', () => {
-      const command = buildCommand(
-        'run',
-        { args: "file1 file2" },
-        context
-      );
+      const command = buildCommand('run', { args: 'file1 file2' }, context);
       expect(command).toMatchInlineSnapshot(`
         Array [
           "run",
@@ -111,7 +119,7 @@ describe('build command', () => {
     it('should put array of user arguments at the end of the command after --', () => {
       const command = buildCommand(
         'run',
-        { args: ["file1", "file2"] },
+        { args: ['file1', 'file2'] },
         context
       );
       expect(command).toMatchInlineSnapshot(`
