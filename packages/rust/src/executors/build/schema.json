@@ -16,6 +16,9 @@
     "profile": {
       "type": "string"
     },
+    "auditable": {
+      "type": "string"
+    },
     "target-dir": {
       "type": "string"
     },
