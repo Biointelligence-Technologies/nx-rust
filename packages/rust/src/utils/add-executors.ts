@@ -12,13 +12,13 @@ export function addBuildExecutor(
     cache: true,
     executor: '@monodon/rust:build',
     outputs: ['{options.artifact-dir}'],
-      options: {
+    options: {
       ...additionalOptions,
     },
     configurations: {
       production: {
         auditable: true,
-        release: true,
+          release: true,
       },
     },
   };
