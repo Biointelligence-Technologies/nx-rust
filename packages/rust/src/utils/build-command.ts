@@ -45,14 +45,14 @@ export function buildCommand(
     }
   }
 
-  if (!args.includes("--package")) {
-    args.push("-p", context.projectName);
+  if (!args.includes('--package')) {
+    args.push('-p', context.projectName);
   }
 
   if (options.args && Array.isArray(options.args)) {
-    args.push("--", ...options.args);
+    args.push('--', ...options.args);
   } else if (options.args && !Array.isArray(options.args)) {
-    args.push("--", options.args);
+    args.push('--', options.args);
   }
 
   return args;
