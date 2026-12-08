@@ -18,7 +18,7 @@ export function addBuildExecutor(
     configurations: {
       production: {
         auditable: true,
-          release: true,
+        release: true,
       },
     },
   };
