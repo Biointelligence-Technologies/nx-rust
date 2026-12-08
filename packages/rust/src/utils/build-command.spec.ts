@@ -24,7 +24,7 @@ describe('build command', () => {
   });
 
   it('should build a command for cargo with auditable enabled', () => {
-    const command = buildCommand('build', { auditable: 'true' }, context);
+    const command = buildCommand('build', { auditable: true }, context);
     expect(command).toMatchInlineSnapshot(`
       Array [
         "auditable",

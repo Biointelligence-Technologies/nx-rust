@@ -17,7 +17,8 @@
       "type": "string"
     },
     "auditable": {
-      "type": "string"
+      "type": "boolean",
+      "default": false
     },
     "target-dir": {
       "type": "string"
